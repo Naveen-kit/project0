@@ -1,0 +1,15 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Flutter
+build/
+.dart_tool/
+.packages
+
+# IDE
+.vscode/
+
+# OS
+.DS_Store

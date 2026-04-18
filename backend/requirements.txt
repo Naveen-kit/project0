@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+pymongo
+playwright
+beautifulsoup4
+fuzzywuzzy
+python-Levenshtein
+apscheduler
+httpcore==1.0.2
+httpx==0.25.2
